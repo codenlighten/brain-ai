@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+*.o
+*.obj
+
+# Generated experiment outputs (live in build/ but also exclude top-level just in case)
+*.csv
+*.png
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Private notes
+idea.md
